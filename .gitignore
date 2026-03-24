@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+data/
+dbt/marketflow/target/
+dbt/marketflow/logs/

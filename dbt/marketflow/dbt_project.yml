@@ -1,0 +1,25 @@
+name: marketflow
+version: "1.0.0"
+profile: marketflow
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  marketflow:
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+
+dispatch:
+  - macro_namespace: dbt_utils
+    search_order: ['dbt_utils']
+
+# Override the generate_schema_name macro to use exact schema names
+# without prepending the target schema

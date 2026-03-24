@@ -1,0 +1,12 @@
+marketflow:
+  outputs:
+    dev:
+      dbname: dev
+      host: marketflow.975305815630.us-east-2.redshift-serverless.amazonaws.com
+      password: HXLYUjngwi044-
+      port: 5439
+      schema: staging
+      threads: 4
+      type: redshift
+      user: admin
+  target: dev

@@ -1,0 +1,32 @@
+[0m17:33:49.661741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AD51C7D580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AD5310A180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AD516C1BB0>]}
+
+
+============================== 17:33:49.674316 | 00aaef42-4fa3-4184-80db-507a1d4d07ff ==============================
+[0m17:33:49.674316 [info ] [MainThread]: Running with dbt=1.11.6
+[0m17:33:49.674316 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Owner\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init marketflow', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:33:49.801441 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Owner\.dbt
+[0m17:33:49.808950 [debug] [MainThread]: Starter project path: C:\code\marketflow\venv\Lib\site-packages\dbt\include\starter_project
+[0m17:33:49.834397 [info ] [MainThread]: 
+Your new dbt project "marketflow" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:33:49.834397 [info ] [MainThread]: Setting up your profile.
+[0m17:34:38.012548 [debug] [MainThread]: Redshift adapter: Setting redshift_connector to ERROR
+[0m17:34:38.013550 [debug] [MainThread]: Redshift adapter: Setting redshift_connector.core to ERROR
+[0m17:37:05.028418 [info ] [MainThread]: Profile marketflow written to C:\Users\Owner\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:37:05.030416 [debug] [MainThread]: Command `dbt init` succeeded at 17:37:05.030416 after 195.64 seconds
+[0m17:37:05.031417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AD53384CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AD53E33FE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AD53B40500>]}
+[0m17:37:05.031417 [debug] [MainThread]: Flushing usage events
+[0m17:37:05.452563 [debug] [MainThread]: An error was encountered while trying to flush usage events

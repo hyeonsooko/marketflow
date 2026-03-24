@@ -1,0 +1,8 @@
+apache-airflow==2.9.0
+pandas
+pyarrow
+boto3
+psycopg2-binary
+requests
+python-dotenv
+dbt-redshift

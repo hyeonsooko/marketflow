@@ -1,0 +1,15 @@
+[0m22:38:08.445320 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000199236E7E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000199280939E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000199262E2540>]}
+
+
+============================== 22:38:08.451325 | 40de4def-e0e4-4f4a-940f-a848026f82ab ==============================
+[0m22:38:08.451325 [info ] [MainThread]: Running with dbt=1.11.6
+[0m22:38:08.452328 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Owner\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:38:08.453326 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\code\marketflow\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:38:08.454326 [debug] [MainThread]: Command `dbt run` failed at 22:38:08.454326 after 0.50 seconds
+[0m22:38:08.455325 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019926BF0680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019923635730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019928473680>]}
+[0m22:38:08.455325 [debug] [MainThread]: Flushing usage events
+[0m22:38:08.804109 [debug] [MainThread]: An error was encountered while trying to flush usage events
